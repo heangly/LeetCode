@@ -1,6 +1,3 @@
-// Time: O(N)
-// Space: O(N)
-
 class Solution {
   encode(strs: string[]): string{ 
     const arr: string[] = []
@@ -26,10 +23,10 @@ class Solution {
       // Extract original string
       const start = delimiter + 1
       const end = start + len
-      const word = str.substring(start, end + 1)
+      const word = str.substring(start, end)
 
       arr.push(word)
-      i = end + 1
+      i = end
     }
 
 

@@ -1,3 +1,6 @@
+// Time: O(N)
+// Space: O(N)
+
 class Solution {
   encode(strs: string[]): string{ 
     const arr: string[] = []
